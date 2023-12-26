@@ -17,6 +17,9 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 
 ### Manifiesto Reactivo
 
+![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/4e151e31-62a5-42e5-b0ec-e507e05126fb)
+
+
 ### Patrón Observer
 
 Es un patrón de diseño
