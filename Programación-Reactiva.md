@@ -28,7 +28,7 @@ Es un patrón que consiste en un componente que normalmente denominamos observab
 
 Es el componente que está observando esas modificaciones, se suscribirá al observable para que cada vez que se modifique ese valor, reciba una información y ejecute una función que ya sea actualizar alguna información en pantalla o modificar otro dato que tengas dentro de tu aplicación que esta basado en la información de ese flujo de datos.
 
-### ventajas / desventajas
+### Ventajas / Desventajas
 
 ### Frameworks reactivos ⇒ En diferentes lenguajes
 
@@ -40,3 +40,6 @@ Un ejemplo sencillo en donde se use Programación Reactiva.## ## ## ## ##
 https://www.youtube.com/watch?v=tUB3rNsMYAk&pp=ygUoUHJvZ3JhbWNpb24gcmVhY3RpdmEgbWFuaWZpZXN0byByZWFjdGl2bw%3D%3D
 
 https://www.reactivemanifesto.org/es
+
+https://www.youtube.com/watch?v=WvGIHxUYIgA&t=768s
+
