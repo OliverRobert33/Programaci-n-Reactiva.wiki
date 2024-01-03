@@ -74,9 +74,33 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 * **Complejidad:** La programación reactiva puede resultar más compleja en comparación con otras formas de programación. Esto se debe a que implica la construcción de sistemas altamente optimizados y escalables, lo que puede hacer que el código sea más difícil de entender y mantener.
 * **Depurar no es más fácil:** La naturaleza asíncrona de la programación reactiva puede dificultar la depuración de errores.
 
-## Frameworks reactivos ⇒ En diferentes lenguajes
+## Frameworks reactivos
 
-![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/611c056a-75ea-45b6-a83f-31456bf1bc7d)
+**Java**
+
+* **Spring:** Popular framework para construir aplicaciones empresariales escalables. Incorpora programación reactiva con abstracciones para gestionar flujos de datos asíncronos reactivamente.
+
+* **JFS:** Framework específico para habilitar programación funcional y reactiva en Java. Provee una API para gestionar flujos de datos, operadores, etc.
+
+**JavaScript**  
+
+* **React:** Biblioteca para interfaces de usuario declarativas. Usa un modelo de renderizado orientado a flujos de datos y eventos, permitiendo actualizaciones asíncronas muy reactivas.
+
+* **Vue.js:** También para interfaces de usuario. Implementa reactividad en los data bindings para actualizar solo los componentes necesarios al cambiar los datos.
+
+**Scala**
+
+* **Akka:** Basado en actores, permite alta concurrencia, escalabilidad y tolerancia a fallos mediante mensajes asíncronos entre actores lightweight.
+
+* **Play:** Para aplicaciones web reactivas. Usa programación orientada a eventos para responder non-blocking a solicitudes entrantes.
+
+**Python**
+
+* **Flask:** Microframework web. Permite construir APIs y servicios web altamente escalables de manera muy simple utilizando Python.
+
+**Rust** 
+
+* **Tokio:** Habilita programación asíncrona en Rust mediante tasks, streams y sinks para obtener alta performance, concurrencia y escabilidad.
 
 ## Operadores
 #### Operadores de creación
