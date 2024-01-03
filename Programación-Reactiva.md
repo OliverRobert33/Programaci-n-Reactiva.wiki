@@ -19,6 +19,13 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 
 ![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/4e151e31-62a5-42e5-b0ec-e507e05126fb)
 
+El manifiesto reactivo consta de 4 principios:
+
+* **Responsivos:** El sistema responde a tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, responsividad significa que los problemas pueden ser detectados rápidamente y tratados efectivamente. Esto nos dice que es sistema debe responder de manera rápida y eficiente las peticiones de los usuarios.
+* **Resilientes:** La resiliencia se refiere a la capacidad del sistema para recuperarse rápida y eficientemente de fallos y continuar funcionando de manera responsiva. Para lograrlo, los sistemas reactivos incorporan estrategias como:
+
+![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/fc46a578-e38f-4b78-b756-08fab32f865f)
+
 
 ## Patrón Observable
 
@@ -30,7 +37,9 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 
 ## Ventajas / Desventajas
 
-### Frameworks reactivos ⇒ En diferentes lenguajes
+## Frameworks reactivos ⇒ En diferentes lenguajes
+
+![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/611c056a-75ea-45b6-a83f-31456bf1bc7d)
 
 ## Operadores
 #### Operadores de creación
