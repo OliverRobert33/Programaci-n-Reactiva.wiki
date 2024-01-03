@@ -103,13 +103,25 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 * **Tokio:** Habilita programación asíncrona en Rust mediante tasks, streams y sinks para obtener alta performance, concurrencia y escabilidad.
 
 ## Operadores
+
+Algunos de los operadores más comunes en la programación reactiva incluyen:
+
+* **Map:** Transforma los elementos de un flujo de datos en otros elementos.
+* **Filter:** Filtra los elementos de un flujo de datos según un criterio específico.
+* **Reduce:** Combina los elementos de un flujo de datos en un solo elemento.
+* **FlatMap:** Transforma los elementos de un flujo de datos en otros flujos de datos.
+* **Zip:** Combina dos flujos de datos en un solo flujo de datos, emitiendo elementos en pares.
+* **Merge:** Combina dos o más flujos de datos en un solo flujo de datos, emitiendo elementos en el orden en que se reciben.
+* **SwitchMap:** Cancela la suscripción a un flujo de datos anterior y se suscribe a un nuevo flujo de datos.
+* **Debounce:** Emite el último elemento de un flujo de datos después de un período de tiempo específico sin recibir nuevos elementos.
 #### Operadores de creación
 
 ### Un ejemplo sencillo en donde se use Programación Reactiva.
 
-https://www.youtube.com/watch?v=tUB3rNsMYAk&pp=ygUoUHJvZ3JhbWNpb24gcmVhY3RpdmEgbWFuaWZpZXN0byByZWFjdGl2bw%3D%3D
+## Referencias
+* https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
+* https://www.youtube.com/watch?v=tUB3rNsMYAk&pp=ygUoUHJvZ3JhbWNpb24gcmVhY3RpdmEgbWFuaWZpZXN0byByZWFjdGl2bw%3D%3D
+* https://www.reactivemanifesto.org/es
+* https://www.youtube.com/watch?v=WvGIHxUYIgA&t=768s
 
-https://www.reactivemanifesto.org/es
-
-https://www.youtube.com/watch?v=WvGIHxUYIgA&t=768s
-
+https://www.ovhcloud.com/es-es/web-hosting/uc-frameworks/ REVISAR
