@@ -92,7 +92,7 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 
 * **Akka:** Basado en actores, permite alta concurrencia, escalabilidad y tolerancia a fallos mediante mensajes asíncronos entre actores lightweight.
 
-* **Play:** Para aplicaciones web reactivas. Usa programación orientada a eventos para responder non-blocking a solicitudes entrantes.
+* **Play Framework:** Es un framework web para Scala (y Java) que se basa en el modelo de concurrencia no bloqueante. Es altamente modular y sigue el patrón de diseño Modelo Vista Controlador (MVC). Play utiliza Akka internamente para la gestión de concurrencia y ofrece una arquitectura que facilita la programación reactiva.
 
 **Python**
 
@@ -105,8 +105,7 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 ## Operadores
 #### Operadores de creación
 
-Un ejemplo sencillo en donde se use Programación Reactiva.## ## ## ## ## 
-
+### Un ejemplo sencillo en donde se use Programación Reactiva.
 
 https://www.youtube.com/watch?v=tUB3rNsMYAk&pp=ygUoUHJvZ3JhbWNpb24gcmVhY3RpdmEgbWFuaWZpZXN0byByZWFjdGl2bw%3D%3D
 
