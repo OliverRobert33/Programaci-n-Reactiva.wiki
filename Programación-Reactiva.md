@@ -15,25 +15,25 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 ![1](https://github.com/OliverRobert33/Investigacion-Programaciion-Funcional/assets/115806636/5faf233b-356f-44ce-8c4a-c1bb539b4931)
 
 
-### Manifiesto Reactivo
+## Manifiesto Reactivo
 
 ![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/4e151e31-62a5-42e5-b0ec-e507e05126fb)
 
 
-### Patrón Observable
+## Patrón Observable
 
 Es un patrón que consiste en un componente que normalmente denominamos observable, que contiene un flujo de información al que podemos suscribirnos de tal forma que cada vez que esa información se modifica, todos esos observers que se ha suscrito al observable serán informados para actualizar lo que corresponda o para realizar la acción que necesiten con esa nueva información.
 
-### Patrón Observer
+## Patrón Observer
 
 Es el componente que está observando esas modificaciones, se suscribirá al observable para que cada vez que se modifique ese valor, reciba una información y ejecute una función que ya sea actualizar alguna información en pantalla o modificar otro dato que tengas dentro de tu aplicación que esta basado en la información de ese flujo de datos.
 
-### Ventajas / Desventajas
+## Ventajas / Desventajas
 
 ### Frameworks reactivos ⇒ En diferentes lenguajes
 
-### Operadores
-## Operadores de creación
+## Operadores
+#### Operadores de creación
 
 Un ejemplo sencillo en donde se use Programación Reactiva.## ## ## ## ## 
 
