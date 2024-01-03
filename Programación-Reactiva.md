@@ -1,6 +1,6 @@
 ##  ¿Qué es la programación reactiva?
 
-La programación reactiva es un paradigma de programación que se centra en el manejo de flujos de datos asíncronos y en la propagación eficiente de cambios. En lugar de adoptar un enfoque donde un componente debe preguntar repetidamente si ha ocurrido un cambio, la programación reactiva se basa en la idea de que los cambios en los datos deben notificar automáticamente a los interesados.
+La programación reactiva es un paradigma de programación enfocado en trabajo con flujos de datos finitos o infinitos de manera asíncrona y en la propagación eficiente de cambios. En lugar de adoptar un enfoque donde un componente debe preguntar repetidamente si ha ocurrido un cambio, la programación reactiva se basa en la idea de que los cambios en los datos deben notificar automáticamente a los interesados.
 
 **Por ejemplo:**
 
@@ -14,9 +14,7 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 
 ![1](https://github.com/OliverRobert33/Investigacion-Programaciion-Funcional/assets/115806636/5faf233b-356f-44ce-8c4a-c1bb539b4931)
 
-
 ## Manifiesto Reactivo
-
 ![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/4e151e31-62a5-42e5-b0ec-e507e05126fb)
 
 El manifiesto reactivo consta de 4 principios:
@@ -58,6 +56,23 @@ Es un patrón que consiste en un componente que normalmente denominamos observab
 Es el componente que está observando esas modificaciones, se suscribirá al observable para que cada vez que se modifique ese valor, reciba una información y ejecute una función que ya sea actualizar alguna información en pantalla o modificar otro dato que tengas dentro de tu aplicación que esta basado en la información de ese flujo de datos.
 
 ## Ventajas / Desventajas
+
+### Ventajas 
+
+* **Escalabilidad:** La programación reactiva mejora la escalabilidad al aprovechar eficientemente los recursos y permitir una fácil escalabilidad para manejar un gran número de peticiones. Esto es especialmente útil en aplicaciones de tiempo real que deben procesar múltiples eventos simultáneamente.
+
+* **Comunicación eficiente:** La programación reactiva sigue el patrón de diseño Observer, lo que permite una comunicación eficiente entre objetos. Los objetos son notificados y actualizados cuando hay un cambio de estado en otro objeto, lo que facilita la gestión de los cambios y la interacción entre los objetos.
+
+* **Manejo de alto volumen de trabajo:** Una de las principales ventajas de la programación reactiva es su capacidad para atender muchas peticiones con un conjunto limitado de hilos. Esto significa que se puede manejar un alto volumen de trabajo sin comprometer el rendimiento.
+
+* **Trabajo con grandes cantidades de datos:** La programación reactiva ofrece la posibilidad de combinar y trabajar con una gran cantidad de datos de manera eficiente. Esto permite procesar grandes volúmenes de información de manera efectiva, lo que es beneficioso en muchos escenarios.
+
+### Desventajas
+
+* **Curva de aprendizaje:** La programación reactiva puede tener una curva de aprendizaje pronunciada, especialmente para aquellos que están acostumbrados a enfoques más tradicionales. Requiere un cambio de mentalidad y una comprensión profunda de los conceptos y operadores reactivos.
+
+* **Complejidad:** La programación reactiva puede resultar más compleja en comparación con otras formas de programación. Esto se debe a que implica la construcción de sistemas altamente optimizados y escalables, lo que puede hacer que el código sea más difícil de entender y mantener.
+* **Depurar no es más fácil:** La naturaleza asíncrona de la programación reactiva puede dificultar la depuración de errores.
 
 ## Frameworks reactivos ⇒ En diferentes lenguajes
 
