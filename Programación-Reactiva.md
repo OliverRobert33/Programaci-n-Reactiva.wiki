@@ -33,6 +33,7 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 ### Frameworks reactivos ⇒ En diferentes lenguajes
 
 ### Operadores
+## Operadores de creación
 
 Un ejemplo sencillo en donde se use Programación Reactiva.## ## ## ## ## 
 
