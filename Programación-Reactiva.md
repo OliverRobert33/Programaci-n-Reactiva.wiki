@@ -22,10 +22,11 @@ Imagina que sigues un canal de YouTube como usuario. En este escenario, el canal
 
 ### Patrón Observable
 
+Es un patrón que consiste en un componente que normalmente denominamos observable, que contiene un flujo de información al que podemos suscribirnos de tal forma que cada vez que esa información se modifica, todos esos observers que se ha suscrito al observable serán informados para actualizar lo que corresponda o para realizar la acción que necesiten con esa nueva información.
 
 ### Patrón Observer
 
-Es un patrón de diseño
+Es el componente que está observando esas modificaciones, se suscribirá al observable para que cada vez que se modifique ese valor, reciba una información y ejecute una función que ya sea actualizar alguna información en pantalla o modificar otro dato que tengas dentro de tu aplicación que esta basado en la información de ese flujo de datos.
 
 ### ventajas / desventajas
 
