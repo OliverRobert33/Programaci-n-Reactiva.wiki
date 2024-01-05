@@ -69,6 +69,9 @@ Es el componente que está observando esas modificaciones, se suscribirá al obs
 
 ### Desventajas
 
+* **Mayor costo en memoria:**
+Este paradigma es más costoso en memoria, porque requiere mayor espacio en memoria para almacenar los flujos de datos ya que se basa en flujos a lo largo del tiempo.
+
 * **Curva de aprendizaje:** La programación reactiva puede tener una curva de aprendizaje pronunciada, especialmente para aquellos que están acostumbrados a enfoques más tradicionales. Requiere un cambio de mentalidad y una comprensión profunda de los conceptos y operadores reactivos.
 
 * **Complejidad:** La programación reactiva puede resultar más compleja en comparación con otras formas de programación. Esto se debe a que implica la construcción de sistemas altamente optimizados y escalables, lo que puede hacer que el código sea más difícil de entender y mantener.
@@ -125,3 +128,4 @@ Algunos de los operadores más comunes en la programación reactiva incluyen:
 * https://www.youtube.com/watch?v=WvGIHxUYIgA&t=768s
 
 https://www.ovhcloud.com/es-es/web-hosting/uc-frameworks/ REVISAR
+http://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html /Revisar
