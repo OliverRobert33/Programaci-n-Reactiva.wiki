@@ -117,7 +117,7 @@ Algunos de los operadores más comunes en la programación reactiva incluyen:
 * **Merge:** Combina dos o más flujos de datos en un solo flujo de datos, emitiendo elementos en el orden en que se reciben.
 * **SwitchMap:** Cancela la suscripción a un flujo de datos anterior y se suscribe a un nuevo flujo de datos.
 * **Debounce:** Emite el último elemento de un flujo de datos después de un período de tiempo específico sin recibir nuevos elementos.
-#### Operadores de creación
+
 
 ### Un ejemplo sencillo en donde se use Programación Reactiva.
 
