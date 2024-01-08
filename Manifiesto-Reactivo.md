@@ -1,5 +1,5 @@
-
 # Manifiesto Reactivo
+
 ![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/4e151e31-62a5-42e5-b0ec-e507e05126fb)
 
 El manifiesto reactivo consta de 4 principios:
@@ -15,7 +15,7 @@ La resiliencia se refiere a la capacidad del sistema para recuperarse rápida y 
 ![image](https://github.com/OliverRobert33/Programaci-n-Reactiva/assets/115806636/fc46a578-e38f-4b78-b756-08fab32f865f)
 
 ## 3. **Elásticos:** 
-# Manifiesto Reactivo
+
 Se refiere a la habilidad del sistema reactivo para escalar hacia arriba y hacia abajo de manera adaptativa para acomodar variaciones en la demanda y carga de trabajo entrante. En lugar de aprovisionar infraestructura para la máxima carga posible, los sistemas reactivos pueden automatizar el escalado horizontal de los recursos informáticos asignados dinámicamente basado en el tráfico y requerimientos observados en tiempo real. Por ejemplo, se pueden añadir o remover instancias de procesamiento en la nube, balancear cargas entre nodos o reasignar recursos para entregar el throughput necesario para responder de manera elástica ante los cambios en los patrones de tráfico sin comprometer la responsividad.
 
 ## 4. **Orientados a Mensajes:** 
